@@ -85,9 +85,9 @@ def plot_path(sg, path, margin=[0,0], titles = ["Redteam path","Non-redteam path
         sg[i].vs['label_size'] = 0
         for j in [x[i] for x in path]:
             sg[i].vs[j]['size'] = 0
-            sg[i].vs[j]['label_size'] = 15
+            sg[i].vs[j]['label_size'] = 20
         ig.plot(sg[i], target=ax[i], layout=sg[i].layout_reingold_tilford(),
                 edge_color='lightgrey', edge_arrow_size=0)    
-        ax[i].set_title(titles[i], fontsize=18)
+        ax[i].set_title(titles[i], fontsize=24)
         ax[i].invert_yaxis()
         ax[i].margins(x=margin[i])
